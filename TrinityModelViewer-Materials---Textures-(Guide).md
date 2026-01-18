@@ -1,5 +1,3 @@
-# TrinityModelViewer Materials / Textures (Guide)
-
 Picking up from the model importing guide we can now configure our textures.
 
 ## Quick path (if you only want recolors)
