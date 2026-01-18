@@ -1,5 +1,3 @@
-# TrinityModelViewer Materials (Info)
-
 This is the “what does this texture/slot do?” part of the materials docs.
 
 ## Common texture slots
