@@ -1,5 +1,3 @@
-# TrinityModelViewer Navigation (UI Guide)
-
 Guide on how to use Trinity Model Viewer Basic Buttons and Functions
 
 ## Menus
