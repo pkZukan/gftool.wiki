@@ -1,5 +1,3 @@
-# Legends Trinity Model Importing Guide (ZA Clothing Focus)
-
 Please read the Navigation Guide first.
 
 ## Export from TrinityModelViewer
